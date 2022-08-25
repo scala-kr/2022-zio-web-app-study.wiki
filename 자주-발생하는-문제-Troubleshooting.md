@@ -33,7 +33,7 @@ sbt.compiler.EvalException: Type error in expression
 
 sbt의 DSL도 이런 식으로 되어 있어서 "dev.zio" %% "zio-test" % zioVersion % "test" 를 implicit class까지 포함해서 메소드 체인 형태로 풀어보면 아래와 같습니다.  (참고: https://docs.scala-lang.org/tour/operators.html)
 
-``scala
+```scala
 stringToOrganization("dev.zio"): Organization
   .%%("zio-test")              : OrganizationArtifactName
   .%(zioVersion)               : ModuleID
