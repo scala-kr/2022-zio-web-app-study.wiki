@@ -31,7 +31,7 @@ sbt.compiler.EvalException: Type error in expression
 
 스칼라에서는 Int, Boolean 같은 모든 원시 타입들조차 클래스고 + - 같은 연산자들도 이 클래스의 메소드라 어떤 의미에서는 자바보다 더 OOP에 진심인 언어라고도 할 수 있어요.
 
-sbt의 DSL도 이런 식으로 되어 있어서 "dev.zio" %% "zio-test" % zioVersion % "test" 를 implicit class까지 포함해서 메소드 체인 형태로 풀어보면 아래와 같습니다.  (참고: https://docs.scala-lang.org/tour/operators.html)
+sbt의 DSL도 이런 식으로 되어 있어서 "dev.zio" %% "zio-test" % zioVersion % "test" 를 implicit conversion까지 포함해서 메소드 체인 형태로 풀어보면 아래와 같습니다.  (참고: https://docs.scala-lang.org/tour/operators.html)
 
 ```scala
 stringToOrganization("dev.zio"): Organization
