@@ -43,3 +43,6 @@ lazy val core = project   // Same as (project in file("core"))
   )
   .dependsOn(util)
 ```
+
+## References
+- [sbt document](https://www.scala-sbt.org/1.x/docs/Multi-Project.html)
