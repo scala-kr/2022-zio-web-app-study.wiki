@@ -1,3 +1,14 @@
+## IntelliJ에서 sbt에 추가한 의존성을 사용할 수 없음
+![sbt settings](https://github.com/scala-kr/2022-zio-web-app-study/assets/48788892/3f44c4d3-d749-475e-9e84-16237b0abc90)
+
+Preferences - build - sbt에서 sbt source, project reload, builds 설정을 활성화하면  
+IntelliJ가 SBT를 이용해 프로젝트 의존성을 관리합니다.
+
+참고: https://www.baeldung.com/scala/intellij-with-sbt
+
+
+
+
 ## sbt: `error: overloaded method value % with alternatives`
 
 ### 증상
