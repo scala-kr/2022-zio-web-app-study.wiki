@@ -1,0 +1,10 @@
+- intellij를 이용합니다. (커뮤니티 버전도 상관X) (자동완성이 잘 안될 수 있어 최신버전 사용을 권장합니다.)
+	- jdk 설치
+		- 11, 17 등 LTS버전을 설치합니다
+		- cpu 아키텍쳐에 맞춰 설치합니다. (apple silicon은 aarch 64)
+	- plugin 설치
+		- scala
+		- sbt
+		- zio
+	- 프로젝트 만들기
+		- https://www.youtube.com/watch?v=qrMieHqggd0
