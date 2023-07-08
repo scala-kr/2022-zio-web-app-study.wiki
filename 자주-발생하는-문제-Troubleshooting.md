@@ -7,6 +7,11 @@ IntelliJ가 SBT를 이용해 프로젝트 의존성을 관리합니다.
 참고: https://www.baeldung.com/scala/intellij-with-sbt
 
 
+<br>
+<br>
+<br>
+<br>
+<br>
 
 
 ## sbt: `error: overloaded method value % with alternatives`
